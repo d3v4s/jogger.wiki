@@ -460,7 +460,7 @@ Return true if _Jogger-Lock_ is active, false otherwise.
 
 #### `void setLock(boolean lock)`
 
-This method can enable or disable _Jogger-Lock_.
+This method can enable or disable _Jogger-Lock_.  
 Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Parameters:**
