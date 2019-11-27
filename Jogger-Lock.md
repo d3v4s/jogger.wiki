@@ -12,6 +12,9 @@ of the class [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
 Automatically the write and read methods, check if the log file is
 locked, and if the file is free then lock it and start with the operation.
 
+The method `tryLock()` raise the [LockLogException](https://github.com/d3v4s/jogger/wiki/Exceptions#logfileexception),
+if the timeout expire.
+
 > Example:
 > ```java
 > Jogger jogger = new Jogger();
