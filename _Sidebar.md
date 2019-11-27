@@ -8,3 +8,6 @@
 ## [Exceptions](https://github.com/d3v4s/jogger/wiki/Exceptions)
 * [LogFileException](https://github.com/d3v4s/jogger/wiki/Exceptions#logfileexception)
 * [LockLogException](https://github.com/d3v4s/jogger/wiki/Exceptions#locklogexception)
+
+## Feature
+* [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock)

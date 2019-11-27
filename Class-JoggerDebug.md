@@ -59,22 +59,17 @@ This construct set the log name and the max size of log file.
   * [void setPrintStackTrace(boolean printStackTrace)](#)
 
 * [**Log**](#log)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-
-* [**Protected**](#protected)
-  * [boolean tryLock()](#boolean-trylock)
-  * [void tryUnlock()](#void-tryunlock)
+  * [void writeLog(String write)](#)
+  * [void writeStart()](#)
+  * [void writeStart(String write)](#)
+  * [void writeEnd()](#)
+  * [void writeEnd(String write)](#)
+  * [void writeSuccess()](#)
+  * [void writeSuccess(String write)](#)
+  * [void writeFail()](#)
+  * [void writeFail(String write)](#)
+  * [void writeError()](#)
+  * [void writeError(String write)](#)
 
 > Check the class parent [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 for other methods.
@@ -171,6 +166,8 @@ This method active or disable the print of stack trace on log.
 > joggerDebug.setPrintStackTrace(false);
 > ```
 
+***
+
 ### Log
 
 #### `void writeLog(String write)`
@@ -178,7 +175,11 @@ This method active or disable the print of stack trace on log.
 of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
 This method write, the string passed in input, on the debug log only if
-the debug mode is enable.
+the debug mode is enable.  
+If the _printStackTrace_ mode is active, then it print the datetime with the
+stacktrace and at end append your message. Otherwise if _printStackTrace_ is
+diasbled, then print only the datetime with your message.
+Implement _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Parameters:**
 * **write**, string to be writer on debug log file
@@ -190,88 +191,142 @@ the debug mode is enable.
 > joggerDebug.writeLog("DEBUG ENABLED");
 > ```
 
-***
+#### `void writeStart()`
 
-#### `String getLogFilePath()`
-> `throws LogFileException`
-
-This method get the path of log file to work on.
-
-**Return:**  
-Return the string with the path of log file to work on.
-
-**Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+This method write 'STARTING', through the `writLog(String write)` method.
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> String logFilePath = jogger.getLogFilePath();
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeStart();
 > ```
 
-***
+#### `void writeStart(String write)`
 
-#### `File getFile()`
-> `throws LogFileException`
+This method write 'STARTING' with your message, through the `writLog(String write)` method.
 
-This method get the log file to work on.
+> Output format: `STARTING -- {0}`
 
-**Return:**  
-Return the log file to work on.
-
-**Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+**Parameters:**
+* **write**, message to be writer on debug log file
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> File logFile = jogger.getFile();
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeStart("JOGGER IS COOL!!!");
 > ```
 
-***
+#### `void writeEnd()`
 
-#### `File getFileIfExists()`
-> `throws LogFileException`
-
-This method get the log file to work on, only if it exists.
-
-**Return:**  
-If the log file exists return it, otherwise return null.
-
-**Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+This method write 'END', through the `writLog(String write)` method.
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> File logFile = jogger.getFileIfExists();
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeEnd();
 > ```
 
-***
+#### `void writeEnd(String write)`
 
-### Protected
+This method write 'END' with your message, through the `writLog(String write)` method.
 
-#### `boolean tryLock()`
-> `throws LockLogException`
+> Output format: `END -- {0}`
 
-This method is used to implement _Jogger-Lock_.  
-It check if _Jogger-Lock_ is enable,
-then in this case try to lock the file using the class `java.util.concurrent.locks.ReentrantLock`.
-For more info ~~[Jogger-Lock](#)~~.
+**Parameters:**
+* **write**, message to be writer on debug log file
 
-**Return:**  
-Return true if _Jogger-Lock_ is disable or the lock is successful, false otherwise.
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeEnd("420 TIME");
+> ```
 
-**Exceptions:**
-* **LockLogException**, exception raised if the timeout for the lock expires
+#### `void writeSuccess()`
 
-***
+This method write 'SUCCESS', through the `writLog(String write)` method.
 
-#### `void tryUnlock()`
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeSuccess();
+> ```
 
-This method is used to implement _Jogger-Lock_.  
-It check if _Jogger-Lock_ is enable,
-then in this case unlock the file using the class `java.util.concurrent.locks.ReentrantLock`.
-For more info ~~[Jogger-Lock](#)~~.
+#### `void writeSuccess(String write)`
+
+This method write 'SUCCESS' with your message, through the `writLog(String write)` method.
+
+> Output format: `SUCCESS -- {0}`
+
+**Parameters:**
+* **write**, message to be writer on debug log file
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeSuccess("OH YES BABY!!!");
+> ```
+
+#### `void writeFail()`
+
+This method write 'FAIL', through the `writLog(String write)` method.
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeFail();
+> ```
+
+#### `void writeFail(String write)`
+
+This method write 'FAIL' with your message, through the `writLog(String write)` method.
+
+> Output format: `FAIL -- {0}`
+
+**Parameters:**
+* **write**, message to be writer on debug log file
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeFail("DAMN!!!");
+> ```
+
+#### `void writeError()`
+
+This method write 'FAIL', through the `writLog(String write)` method.
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeError();
+> ```
+
+#### `void writeError(String write)`
+
+This method write 'FAIL' with your message, through the `writLog(String write)` method.
+
+> Output format: `FAIL -- {0}`
+
+**Parameters:**
+* **write**, message to be writer on debug log file
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeError("AZZ!!!");
+> ```
+> joggerDebug.setDebug(true);
+> joggerDebug.writeLog("DEBUG ENABLED");
+> ```
 
 ***
