@@ -471,7 +471,7 @@ This method set the maximum size for log file.
 #### `boolean isLock()`
 
 This method check if the _Jogger-Lock_ is active.  
-Read ~~[Jogger-Lock](#)~~.
+Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Return:**  
 Return true if _Jogger-Lock_ is active, false otherwise.
@@ -489,7 +489,7 @@ Return true if _Jogger-Lock_ is active, false otherwise.
 #### `void setLock(boolean lock)`
 
 This method can enable or disable _Jogger-Lock_.
-Read ~~[Jogger-Lock](#)~~.
+Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Parameters:**
 * **lock**, true for active it, false otherwise
@@ -537,7 +537,9 @@ This method get the split path of log directory.
 #### `void writeLog(String write)`
 > `throws LockLogException`
 
-This method get the path of log file to work on.
+This method write the string passed on the log.  
+Implementing _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
+
 
 **Parameters:**
 * **write**, string to be writer on log file
@@ -618,7 +620,7 @@ If the log file exists return it, otherwise return null.
 This method is used to implement _Jogger-Lock_.  
 It check if _Jogger-Lock_ is enable,
 then in this case try to lock the file using the class `java.util.concurrent.locks.ReentrantLock`.
-For more info ~~[Jogger-Lock](#)~~.
+For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Return:**  
 Return true if _Jogger-Lock_ is disable or the lock is successful, false otherwise.
@@ -633,6 +635,6 @@ Return true if _Jogger-Lock_ is disable or the lock is successful, false otherwi
 This method is used to implement _Jogger-Lock_.  
 It check if _Jogger-Lock_ is enable,
 then in this case unlock the file using the class `java.util.concurrent.locks.ReentrantLock`.
-For more info ~~[Jogger-Lock](#)~~.
+For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 ***
