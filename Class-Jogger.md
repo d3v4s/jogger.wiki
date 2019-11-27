@@ -335,6 +335,7 @@ If exists return the path of log file to work on, null otherwise.
 #### `String getPrefixLogFile()`
 
 This method get the prefix for log file name.
+> Default *log\_*
 
 **Return:**  
 Return the prefix for log file name.
@@ -361,6 +362,7 @@ This method set the prefix for log file name.
 #### `String getLogName()`
 
 This method get the log name.
+> Default _jogger_
 
 **Return:**  
 Return the log name.
@@ -385,6 +387,7 @@ This method set the log name.
 > ```
 
 #### `String getFileType()`
+> Default _.log_
 
 This method get the log file type.
 
@@ -413,6 +416,7 @@ This method set the log file type.
 #### `int getMaxSizeBytes()`
 
 This method get the maximum size for log file.
+> Default _51200_
 
 **Return:**  
 Return the maximum size, in bytes, for log file.
@@ -440,6 +444,7 @@ This method set the maximum size for log file.
 
 This method check if the _Jogger-Lock_ is active.  
 Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
+> Default _false_
 
 **Return:**  
 Return true if _Jogger-Lock_ is active, false otherwise.
@@ -447,6 +452,7 @@ Return true if _Jogger-Lock_ is active, false otherwise.
 > Example:
 > ```java
 > Jogger jogger = new Jogger();
+> jogger.setLock(true);
 > if (jogger.isLock()) {
 >	//your code
 > }
@@ -469,6 +475,7 @@ Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 #### `String[] getSplitLogDir()`
 
 This method get the split path of log directory.
+> Default _{"jogger"}_
 
 **Return:**  
 Return the split path of log directory.

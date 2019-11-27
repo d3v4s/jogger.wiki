@@ -107,35 +107,6 @@ This method active or disable the debug mode.
 > joggerDebug.setDebug(true);
 > ```
 
-#### `boolean isDebug()`
-
-This method check if the application is on debug mode.
-> Default _false_
-
-**Return:**  
-Return true if the application is on debug mode, false otherwise.
-
-> Example:
-> ```java
-> JoggerDebug joggerDebug = new JoggerDebug();
-> if (joggerDebug.isDebug()) {
->	// your code
-> }
-> ```
-
-#### `void setDebug(boolean debug)`
-
-This method active or disable the debug mode.
-
-**Parameters:**
-* **debug**, true for active it, false otherwise
-
-> Example:
-> ```java
-> JoggerDebug joggerDebug = new JoggerDebug();
-> joggerDebug.setDebug(true);
-> ```
-
 #### `boolean isPrintStackTrace()`
 
 This method check if the print of stack trace on log is active.
