@@ -6,9 +6,9 @@
 Jogger is the principal class to manage the logs.
 
 ## Constructs
-* [Jogger(String... splitLogDir)](#)
-* [Jogger(String logName, String... splitLogDir)](#)
-* [Jogger(String logName, Integer maxSizeBytes, String... splitLogDir)](#)
+* [Jogger(String... splitLogDir)](#joggerstring-splitlogdir)
+* [Jogger(String logName, String... splitLogDir)](#joggerstring-logname-string-splitlogdir)
+* [Jogger(String logName, Integer maxSizeBytes, String... splitLogDir)](#joggerstring-logname-integer-maxsizebytes-string-splitlogdir)
 
 ***
 
@@ -61,24 +61,24 @@ This construct set the log name, max size of log file and the path.
 ## Methods
 
 * [**Static**](#static)
-  * [void writeLog(String write, String logName, String... splitLogDir)](#)
-  * [void writeLog(String write, String logName, Integer maxSizeBytes, String... splitLogDir)](#)
-  * [String getLogDirPath(String... splitLogDir)](#)
-  * [File getLogFile(String logName, String... splitLogDir)](#)
-  * [File getLogFile(String logName, Integer maxSizeBytes, String... splitLogDir)](#)
-  * [File getLogFileIfExists(String logName, String... splitLogDir)](#)
-  * [File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)](#)
-  * [String getLogFilePath(String logName, String... dirLog)](#)
-  * [String getLogFilePath(String logName, Integer maxSizeBytes, String... dirLog)](#)
-  * [String getLogFilePathIfExists(String logName, String... dirLog)](#)
-  * [String getLogFilePathIfExists(String logName, Integer maxSizeBytes, String... dirLog)](#)
+  * [void writeLog(String write, String logName, String... splitLogDir)](#void-writelogstring-write-string-logname-string-splitlogdir)
+  * [void writeLog(String write, String logName, Integer maxSizeBytes, String... splitLogDir)](#void-writelogstring-write-string-logname-integer-maxsizebytes-string-splitlogdir)
+  * [String getLogDirPath(String... splitLogDir)](#string-getlogdirpathstring-splitlogdir)
+  * [File getLogFile(String logName, String... splitLogDir)](#file-getlogfilestring-logname-string-splitlogdir)
+  * [File getLogFile(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfilestring-logname-integer-maxsizebytes-string-splitlogdir)
+  * [File getLogFileIfExists(String logName, String... splitLogDir)](#file-getlogfileifexistsstring-logname-string-splitlogdir)
+  * [File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfileifexistsstring-logname-integer-maxsizebytes-string-splitlogdir)
+  * [String getLogFilePath(String logName, String... splitLogDir)](#string-getlogfilepathstring-logname-string--splitlogdir)
+  * [String getLogFilePath(String logName, Integer maxSizeBytes, String... splitLogDir)](#string-getlogfilepathstring-logname-integer-maxsizebytes-string-splitlogdir)
+  * [String getLogFilePathIfExists(String logName, String... splitLogDir)](#string-getlogfilepathifexistsstring-logname-string-splitlogdir)
+  * [String getLogFilePathIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfileifexistsstring-logname-integer-maxsizebytes-string-splitlogdir-1)
 
 ***
 
 * [**Get and Set**](#get-and-set)
   * [String getPrefixLogFile()](#)
   * [void setPrefixLogFile(String prefixLogFile)](#)
-  * [String getLogName()](#)
+  * [String getLogName()](#string-getlogdirpathstring-splitlogdir)
   * [void setLogName(String logName)](#)
   * [String getFileType()](#)
   * [void setFileType(String fileType)](#)
