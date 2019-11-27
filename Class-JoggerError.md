@@ -1,4 +1,5 @@
 # JoggerError
+> Extends [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
 > Package [jogger](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger)  
 > File [JoggerError.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/JoggerError.java)

@@ -4,7 +4,8 @@
 > Package [jogger](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger)  
 > File [JoggerDebug.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/JoggerDebug.java)
 
-JoggerDebug is the class to manage the logs for debugging an application.
+JoggerDebug is the class to manage the debug logs of an application.  
+This class is an extension of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger) class.
 
 ## Constructs
 * [JoggerDebug()](#)
@@ -16,7 +17,6 @@ JoggerDebug is the class to manage the logs for debugging an application.
 ### `JoggerDebug()`
 
 This is a simple construct.
-
 
 > Example:
 > ```java
@@ -42,7 +42,6 @@ This construct set the log name and the max size of log file.
 **Parameters:**
 * **logName**, name for log file
 * **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to work on
 
 > Example:
 > ```java
@@ -52,21 +51,6 @@ This construct set the log name and the max size of log file.
 ***
 
 ## Methods
-
-* [**Static**](#static)
-  * [void writeLog(String write, String logName, String... splitLogDir)](#void-writelogstring-write-string-logname-string-splitlogdir)
-  * [void writeLog(String write, String logName, Integer maxSizeBytes, String... splitLogDir)](#void-writelogstring-write-string-logname-integer-maxsizebytes-string-splitlogdir)
-  * [String getLogDirPath(String... splitLogDir)](#string-getlogdirpathstring-splitlogdir)
-  * [File getLogFile(String logName, String... splitLogDir)](#file-getlogfilestring-logname-string-splitlogdir)
-  * [File getLogFile(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfilestring-logname-integer-maxsizebytes-string-splitlogdir)
-  * [File getLogFileIfExists(String logName, String... splitLogDir)](#file-getlogfileifexistsstring-logname-string-splitlogdir)
-  * [File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfileifexistsstring-logname-integer-maxsizebytes-string-splitlogdir)
-  * [String getLogFilePath(String logName, String... splitLogDir)](#string-getlogfilepathstring-logname-string--splitlogdir)
-  * [String getLogFilePath(String logName, Integer maxSizeBytes, String... splitLogDir)](#string-getlogfilepathstring-logname-integer-maxsizebytes-string-splitlogdir)
-  * [String getLogFilePathIfExists(String logName, String... splitLogDir)](#string-getlogfilepathifexistsstring-logname-string-splitlogdir)
-  * [String getLogFilePathIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)](#file-getlogfileifexistsstring-logname-integer-maxsizebytes-string-splitlogdir-1)
-
-***
 
 * [**Get and Set**](#get-and-set)
   * [String getPrefixLogFile()](#string-getprefixlogfile)
@@ -91,6 +75,9 @@ This construct set the log name and the max size of log file.
 * [**Protected**](#protected)
   * [boolean tryLock()](#boolean-trylock)
   * [void tryUnlock()](#void-tryunlock)
+
+> Check the class parent [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
+for other methods.
 
 ***
 
