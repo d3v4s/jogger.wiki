@@ -101,6 +101,8 @@ This construct set the log name, max size of log file and the path.
   * [boolean tryLock()](#boolean-trylock)
   * [void tryUnlock()](#void-tryunlock)
 
+***
+
 ### Static
 
 #### `void writeLog(String write, String logName, String... splitLogDir)`
@@ -121,8 +123,6 @@ This method write a log.
 > Jogger.writeLog("startng log", "myapp", "my", "dir");
 > ```
 
-***
-
 #### `void writeLog(String write, String logName, Integer maxSizeBytes, String... splitLogDir)`
 > `throws LockLogException`
 
@@ -142,8 +142,6 @@ This method write a log.
 > Jogger.writeLog("startng log", "myapp", 1024000 "my", "dir");
 > ```
 
-***
-
 #### `String getLogDirPath(String... splitLogDir)`
 
 This method get the path of log directory, by directory list passed.
@@ -160,8 +158,6 @@ and append to it the folder 'log' with the directory list passed
 > ```java
 > String path = Jogger.getLogDirPath("my", "dir", "log");
 > ```
-
-***
 
 #### `File getLogFile(String logName, String... splitLogDir)`
 > `throws LockLogException`
@@ -182,8 +178,6 @@ Return the log file to work on.
 > ```java
 > File file = Jogger.getLogFile("myapp", "my", "dir", "log");
 > ```
-
-***
 
 #### `File getLogFile(String logName, Integer maxSizeBytes, String... splitLogDir)`
 > `throws LockLogException`
@@ -206,8 +200,6 @@ Return the log file to work on.
 > File file = Jogger.getLogFile("myapp", 1024000, "my", "dir", "log");
 > ```
 
-***
-
 #### `File getLogFileIfExists(String logName, String... splitLogDir)`
 > `throws LockLogException`
 
@@ -227,8 +219,6 @@ If exists return the log file to work on, null otherwise.
 > ```java
 > File file = Jogger.getLogFileIfExists("myapp", "my", "dir", "log");
 > ```
-
-***
 
 #### `File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)`
 > `throws LockLogException`
@@ -251,8 +241,6 @@ If exists return the log file to work on, null otherwise.
 > File file = Jogger.getLogFileIfExists("myapp", 1024000, "my", "dir", "log");
 > ```
 
-***
-
 #### `String getLogFilePath(String logName, String...  splitLogDir)`
 > `throws LockLogException`
 
@@ -272,8 +260,6 @@ Return the path of log file to work on.
 > ```java
 > String path = Jogger.getLogFilePath("myapp", "my", "dir", "log");
 > ```
-
-***
 
 #### `String getLogFilePath(String logName, Integer maxSizeBytes, String... splitLogDir)`
 > `throws LockLogException`
@@ -297,9 +283,6 @@ Return the path of log file to work on.
 > String path = Jogger.getLogFilePath("myapp", 1024000, "my", "dir", "log");
 > ```
 
-***
-
-
 #### `String getLogFilePathIfExists(String logName, String... splitLogDir)`
 > `throws LockLogException`
 
@@ -319,8 +302,6 @@ If exists return the path of log file to work on, null otherwise.
 > ```java
 > File file = Jogger.getLogFile("myapp", "my", "dir", "log");
 > ```
-
-***
 
 #### `File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)`
 > `throws LockLogException`
@@ -360,8 +341,6 @@ Return the prefix for log file name.
 > String string = jogger.getPrefixLogFile();
 > ```
 
-***
-
 #### `void setPrefixLogFile(String prefixLogFile)`
 
 This method set the prefix for log file name.
@@ -374,8 +353,6 @@ This method set the prefix for log file name.
 > Jogger jogger = new Jogger();
 > jogger.setPrefixLogFile("mylog_");
 > ```
-
-***
 
 #### `String getLogName()`
 
@@ -390,8 +367,6 @@ Return the log name.
 > String string = jogger.getLogName();
 > ```
 
-***
-
 #### `void setLogName(String logName)`
 
 This method set the log name.
@@ -404,9 +379,6 @@ This method set the log name.
 > Jogger jogger = new Jogger();
 > jogger.setLogName("myapp");
 > ```
-
-***
-
 
 #### `String getFileType()`
 
@@ -421,8 +393,6 @@ Return the log file type.
 > String string = jogger.getFileType();
 > ```
 
-***
-
 #### `void setFileType(String fileType)`
 
 This method set the log file type.
@@ -435,8 +405,6 @@ This method set the log file type.
 > Jogger jogger = new Jogger();
 > jogger.setFileType(".log");
 > ```
-
-***
 
 #### `int getMaxSizeBytes()`
 
@@ -451,8 +419,6 @@ Return the maximum size, in bytes, for log file.
 > int maxSize = jogger.getMaxSizeBytes();
 > ```
 
-***
-
 #### `void setMaxSizeBytes(int maxSizeBytes)`
 
 This method set the maximum size for log file.
@@ -465,8 +431,6 @@ This method set the maximum size for log file.
 > Jogger jogger = new Jogger();
 > jogger.setMaxSizeBytes(1024000);
 > ```
-
-***
 
 #### `boolean isLock()`
 
@@ -484,8 +448,6 @@ Return true if _Jogger-Lock_ is active, false otherwise.
 > }
 > ```
 
-***
-
 #### `void setLock(boolean lock)`
 
 This method can enable or disable _Jogger-Lock_.
@@ -500,8 +462,6 @@ Read [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 > jogger.setLock(true);
 > ```
 
-***
-
 #### `String[] getSplitLogDir()`
 
 This method get the split path of log directory.
@@ -514,8 +474,6 @@ Return the split path of log directory.
 > Jogger jogger = new Jogger();
 > String[] splitPath = jogger.getSplitLogDir();
 > ```
-
-***
 
 #### `void setSplitLogDir(String... splitLogDir)`
 
@@ -553,8 +511,6 @@ Implementing _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s
 > jogger.writeLog("YEEEEEAAAAHH!!!");
 > ```
 
-***
-
 #### `String getLogFilePath()`
 > `throws LogFileException`
 
@@ -572,8 +528,6 @@ Return the string with the path of log file to work on.
 > String logFilePath = jogger.getLogFilePath();
 > ```
 
-***
-
 #### `File getFile()`
 > `throws LogFileException`
 
@@ -590,8 +544,6 @@ Return the log file to work on.
 > Jogger jogger = new Jogger();
 > File logFile = jogger.getFile();
 > ```
-
-***
 
 #### `File getFileIfExists()`
 > `throws LogFileException`
@@ -627,8 +579,6 @@ Return true if _Jogger-Lock_ is disable or the lock is successful, false otherwi
 
 **Exceptions:**
 * **LockLogException**, exception raised if the timeout for the lock expires
-
-***
 
 #### `void tryUnlock()`
 
