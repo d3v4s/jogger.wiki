@@ -53,24 +53,24 @@ This construct set the log name and the max size of log file.
 ## Methods
 
 * [**Get and Set**](#get-and-set)
-  * [String getPrefixLogFile()](#string-getprefixlogfile)
-  * [void setPrefixLogFile(String prefixLogFile)](#void-setprefixlogfilestring-prefixlogfile)
-  * [String getLogName()](#string-getlogname)
-  * [void setLogName(String logName)](#void-setlognamestring-logname)
-  * [String getFileType()](#string-getfiletype)
-  * [void setFileType(String fileType)](#void-setfiletypestring-filetype)
-  * [int getMaxSizeBytes(](#int-getmaxsizebytes)
-  * [void setMaxSizeBytes(int maxSizeBytes)](#void-setmaxsizebytesint-maxsizebytes)
-  * [boolean isLock()](#boolean-islock)
-  * [void setLock(boolean lock)](#void-setlockboolean-lock)
-  * [String[] getSplitLogDir()](#string-getsplitlogdir)
-  * [void setSplitLogDir(String... splitLogDir)](#void-setsplitlogdirstring-splitlogdir)
+  * [public boolean isDebug()](#)
+  * [void setDebug(boolean debug)](#)
+  * [boolean isPrintStackTrace()](#)
+  * [void setPrintStackTrace(boolean printStackTrace)](#)
 
 * [**Log**](#log)
-  * [void writeLog(String write)](#void-writelogstring-write)
-  * [String getLogFilePath()](#string-getlogfilepath)
-  * [File getFile()](#file-getfile)
-  * [File getFileIfExists()](#file-getfileifexists)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
 
 * [**Protected**](#protected)
   * [boolean tryLock()](#boolean-trylock)
@@ -81,441 +81,101 @@ for other methods.
 
 ***
 
-### Static
-
-#### `void writeLog(String write, String logName, String... splitLogDir)`
-> `throws LockLogException`
-
-This method write a log.
-
-**Parameters:**
-* **write**, string to be writed
-* **logName**, name for log file
-* **splitLogDir**, split path to work on
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> Jogger.writeLog("startng log", "myapp", "my", "dir");
-> ```
-
-***
-
-#### `void writeLog(String write, String logName, Integer maxSizeBytes, String... splitLogDir)`
-> `throws LockLogException`
-
-This method write a log.
-
-**Parameters:**
-* **write**, string to be writed
-* **logName**, name for log file
-* **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to work on
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> Jogger.writeLog("startng log", "myapp", 1024000 "my", "dir");
-> ```
-
-***
-
-#### `String getLogDirPath(String... splitLogDir)`
-
-This method get the path of log directory, by directory list passed.
-
-**Return:**  
-Return the string of the path formatted for OS.  
-The path start with the current working directory,
-and append to it the folder 'log' with the directory list passed
-
-**Parameters:**
-* **splitLogDir**, split path
-
-> Example:
-> ```java
-> String path = Jogger.getLogDirPath("my", "dir", "log");
-> ```
-
-***
-
-#### `File getLogFile(String logName, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get a log file.
-
-**Return:**  
-Return the log file to work on.
-
-**Parameters:**
-* **logName**, name of log file
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFile("myapp", "my", "dir", "log");
-> ```
-
-***
-
-#### `File getLogFile(String logName, Integer maxSizeBytes, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get a log file.
-
-**Return:**  
-Return the log file to work on.
-
-**Parameters:**
-* **logName**, name of log file
-* **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFile("myapp", 1024000, "my", "dir", "log");
-> ```
-
-***
-
-#### `File getLogFileIfExists(String logName, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get a log file if it exists.
-
-**Return:**  
-If exists return the log file to work on, null otherwise.
-
-**Parameters:**
-* **logName**, name of log file
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFileIfExists("myapp", "my", "dir", "log");
-> ```
-
-***
-
-#### `File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get a log file if it exists.
-
-**Return:**  
-If exists return the log file to work on, null otherwise.
-
-**Parameters:**
-* **logName**, name of log file
-* **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFileIfExists("myapp", 1024000, "my", "dir", "log");
-> ```
-
-***
-
-#### `String getLogFilePath(String logName, String...  splitLogDir)`
-> `throws LockLogException`
-
-This method get the path of log file.
-
-**Return:**  
-Return the path of log file to work on.
-
-**Parameters:**
-* **logName**, name of log file
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> String path = Jogger.getLogFilePath("myapp", "my", "dir", "log");
-> ```
-
-***
-
-#### `String getLogFilePath(String logName, Integer maxSizeBytes, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get the path of log file.
-
-**Return:**  
-Return the path of log file to work on.
-
-
-**Parameters:**
-* **logName**, name of log file
-* **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> String path = Jogger.getLogFilePath("myapp", 1024000, "my", "dir", "log");
-> ```
-
-***
-
-
-#### `String getLogFilePathIfExists(String logName, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get the path of log file if it exists.
-
-**Return:**  
-If exists return the path of log file to work on, null otherwise.
-
-**Parameters:**
-* **logName**, name of log file
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFile("myapp", "my", "dir", "log");
-> ```
-
-***
-
-#### `File getLogFileIfExists(String logName, Integer maxSizeBytes, String... splitLogDir)`
-> `throws LockLogException`
-
-This method get the path of log file if it exists.
-
-**Return:**  
-If exists return the path of log file to work on, null otherwise.
-
-**Parameters:**
-* **logName**, name of log file
-* **maxSizeBytes**, maximum size of log file, in bytes
-* **splitLogDir**, split path to search the log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
-
-> Example:
-> ```java
-> File file = Jogger.getLogFile("myapp", 1024000, "my", "dir", "log");
-> ```
-
-***
-
 ### Get and Set
 
-#### `String getPrefixLogFile()`
+#### `boolean isDebug()`
 
-This method get the prefix for log file name.
-
-**Return:**  
-Return the prefix for log file name.
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> String string = jogger.getPrefixLogFile();
-> ```
-
-***
-
-#### `void setPrefixLogFile(String prefixLogFile)`
-
-This method set the prefix for log file name.
-
-**Parameters:**
-* **prefixLogFile**, prefix for log file name
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> jogger.setPrefixLogFile("mylog_");
-> ```
-
-***
-
-#### `String getLogName()`
-
-This method get the log name.
+This method check if the application is on debug mode.
+> Default _false_
 
 **Return:**  
-Return the log name.
+Return true if the application is on debug mode, false otherwise.
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> String string = jogger.getLogName();
-> ```
-
-***
-
-#### `void setLogName(String logName)`
-
-This method set the log name.
-
-**Parameters:**
-* **logName**, log name
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> jogger.setLogName("myapp");
-> ```
-
-***
-
-
-#### `String getFileType()`
-
-This method get the log file type.
-
-**Return:**  
-Return the log file type.
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> String string = jogger.getFileType();
-> ```
-
-***
-
-#### `void setFileType(String fileType)`
-
-This method set the log file type.
-
-**Parameters:**
-* **fileType**, log file type
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> jogger.setFileType(".log");
-> ```
-
-***
-
-#### `int getMaxSizeBytes()`
-
-This method get the maximum size for log file.
-
-**Return:**  
-Return the maximum size, in bytes, for log file.
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> int maxSize = jogger.getMaxSizeBytes();
-> ```
-
-***
-
-#### `void setMaxSizeBytes(int maxSizeBytes)`
-
-This method set the maximum size for log file.
-
-**Parameters:**
-* **maxSizeBytes**, maximum size, in bytes, for log file
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> jogger.setMaxSizeBytes(1024000);
-> ```
-
-***
-
-#### `boolean isLock()`
-
-This method check if the _Jogger-Lock_ is active.  
-Read ~~[Jogger-Lock](#)~~.
-
-**Return:**  
-Return true if _Jogger-Lock_ is active, false otherwise.
-
-> Example:
-> ```java
-> Jogger jogger = new Jogger();
-> if (jogger.isLock()) {
->	//your code
+> JoggerDebug joggerDebug = new JoggerDebug();
+> if (joggerDebug.isDebug()) {
+>	// your code
 > }
 > ```
 
-***
-void-tryunlock
-#### `void setLock(boolean lock)`
+#### `void setDebug(boolean debug)`
 
-This method can enable or disable _Jogger-Lock_.
-Read ~~[Jogger-Lock](#)~~.
+This method active or disable the debug mode.
 
 **Parameters:**
-* **lock**, true for active it, false otherwise
+* **debug**, true for active it, false otherwise
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> jogger.setLock(true);
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
 > ```
 
-***
+#### `boolean isDebug()`
 
-#### `String[] getSplitLogDir()`
-
-This method get the split path of log directory.
+This method check if the application is on debug mode.
+> Default _false_
 
 **Return:**  
-Return the split path of log directory.
+Return true if the application is on debug mode, false otherwise.
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> String[] splitPath = jogger.getSplitLogDir();
+> JoggerDebug joggerDebug = new JoggerDebug();
+> if (joggerDebug.isDebug()) {
+>	// your code
+> }
 > ```
 
-***
+#### `void setDebug(boolean debug)`
 
-#### `void setSplitLogDir(String... splitLogDir)`
-
-This method get the split path of log directory.
+This method active or disable the debug mode.
 
 **Parameters:**
-* **splitLogDir**, split path to log directory
+* **debug**, true for active it, false otherwise
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> jogger.setSplitLogDir("my", "log", "dir");
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
 > ```
 
-***
+#### `boolean isPrintStackTrace()`
+
+This method check if the print of stack trace on log is active.
+> Default _true_
+
+**Return:**  
+Return true if the print of stack trace is active, false otherwise.
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> if (joggerDebug.isPrintStackTrace()) {
+>	// your code
+> }
+> ```
+
+#### `void setPrintStackTrace(boolean printStackTrace)`
+
+This method active or disable the print of stack trace on log.
+
+**Parameters:**
+* **printStackTrace**, true for active it, false otherwise
+
+> Example:
+> ```java
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.setPrintStackTrace(false);
+> ```
 
 ### Log
 
 #### `void writeLog(String write)`
-> `throws LockLogException`
+> Override [void writeLog(String write)](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
+of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
 This method write .
 
