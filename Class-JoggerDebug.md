@@ -174,21 +174,20 @@ This method active or disable the print of stack trace on log.
 ### Log
 
 #### `void writeLog(String write)`
-> Override [void writeLog(String write)](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
+> Override [`void writeLog(String write)`](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
 of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
-This method write .
+This method write, the string passed in input, on the debug log only if
+the debug mode is enable.
 
 **Parameters:**
-* **write**, string to be writer on log file
-
-**Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **write**, string to be writer on debug log file
 
 > Example:
 > ```java
-> Jogger jogger = new Jogger();
-> jogger.writeLog("YEEEEEAAAAHH!!!");
+> JoggerDebug joggerDebug = new JoggerDebug();
+> joggerDebug.setDebug(true);
+> joggerDebug.writeLog("DEBUG ENABLED");
 > ```
 
 ***

@@ -495,7 +495,7 @@ This method get the split path of log directory.
 #### `void writeLog(String write)`
 > `throws LockLogException`
 
-This method write the string passed on the log.  
+This method write the string passed, on the log.  
 Implementing _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 
