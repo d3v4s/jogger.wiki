@@ -58,6 +58,8 @@ This construct set the log name, max size of log file and the path.
 > Jogger j2 = new Jogger("log_name", 1024000, "my", "path", "to", "log");
 > ```
 
+***
+
 ## Methods
 
 * [**Static**](#static)
@@ -98,8 +100,6 @@ This construct set the log name, max size of log file and the path.
 * [**Protected**](#protected)
   * [boolean tryLock()](#boolean-trylock)
   * [void tryUnlock()](#void-tryunlock)
-
-***
 
 ### Static
 

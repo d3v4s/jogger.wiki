@@ -1,49 +1,43 @@
 # JoggerDebug
+> Extends [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
 > Package [jogger](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger)  
 > File [JoggerDebug.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/JoggerDebug.java)
 
-Jogger is the principal class to manage the logs.
+JoggerDebug is the class to manage the logs for debugging an application.
 
 ## Constructs
-* [JoggerError()](#)
-* [JoggerError(String nameLog)](#)
-* [JoggerError(String nameLog, Integer maxSizeBytes)](#)
+* [JoggerDebug()](#)
+* [JoggerDebug(String nameLog)](#)
+* [JoggerDebug(String nameLog, Integer maxSizeBytes)](#)
 
 ***
 
-### `Jogger(String... splitLogDir)`
+### `JoggerDebug()`
 
-This construct set the path to work on, divided by directory.
+This is a simple construct.
 
-**Parameters:**
-* **splitLogDir**, split path to work on
 
 > Example:
 > ```java
-> // this set the path 'my/path/to/work'
-> Jogger j = new Jogger("my", "path", "to", "work");
+> JoggerDebug j = new JoggerDebug();
 > ```
 
-### `Jogger(String logName, String... splitLogDir)`
+### `JoggerDebug(String logName)`
 
-This construct set the log name and the path.
+This construct set the log name.
 
 **Parameters:**
 * **logName**, name for log file
-* **splitLogDir**, split path to work on
 
 > Example:
 > ```java
-> // set only logName and use the default log path
-> Jogger j = new Jogger("log_name");
-> // otherwise
-> Jogger j2 = new Jogger("log_name", "my", "path", "to", "log");
+> JoggerDebug j = new JoggerDebug("log_name");
 > ```
 
-### `Jogger(String logName, Integer maxSizeBytes, String... splitLogDir)`
+### `JoggerDebug(String logName, Integer maxSizeBytes)`
 
-This construct set the log name, max size of log file and the path.
+This construct set the log name and the max size of log file.
 
 **Parameters:**
 * **logName**, name for log file
@@ -52,11 +46,10 @@ This construct set the log name, max size of log file and the path.
 
 > Example:
 > ```java
-> // set only logName and max size, use the default log path
-> Jogger j = new Jogger("log_name", 1024000);
-> // otherwise
-> Jogger j2 = new Jogger("log_name", 1024000, "my", "path", "to", "log");
+> JoggerDebug j = new JoggerDebug("log_name", 1024000);
 > ```
+
+***
 
 ## Methods
 

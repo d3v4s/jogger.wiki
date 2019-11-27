@@ -3,7 +3,7 @@
 > Package [jogger](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger)  
 > File [JoggerError.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/JoggerError.java)
 
-Jogger is the principal class to manage the logs.
+JoggerError is the principal class to manage the logs.
 
 ## Constructs
 * [JoggerError()](#)
@@ -12,7 +12,7 @@ Jogger is the principal class to manage the logs.
 
 ***
 
-### `Jogger(String... splitLogDir)`
+### `JoggerError(String... splitLogDir)`
 
 This construct set the path to work on, divided by directory.
 
