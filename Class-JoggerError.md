@@ -70,7 +70,7 @@ This method print, on error log, the exception passed.
 Implement _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 
 **Exceptions:**
-* **LockLogException**, exception raised if the timeout for the lock expires
+* **LockLogException**, exception thrown if the timeout for the lock expires
 
 > Example:
 > ```java

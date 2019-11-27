@@ -120,7 +120,7 @@ This method write a log.
 * **splitLogDir**, split path to work on
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -139,7 +139,7 @@ This method write a log.
 * **splitLogDir**, split path to work on
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -176,7 +176,7 @@ Return the log file to work on.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -197,7 +197,7 @@ Return the log file to work on.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -217,7 +217,7 @@ If exists return the log file to work on, null otherwise.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -238,7 +238,7 @@ If exists return the log file to work on, null otherwise.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -258,7 +258,7 @@ Return the path of log file to work on.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -280,7 +280,7 @@ Return the path of log file to work on.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -300,7 +300,7 @@ If exists return the path of log file to work on, null otherwise.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -321,7 +321,7 @@ If exists return the path of log file to work on, null otherwise.
 * **splitLogDir**, split path to search the log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -514,7 +514,7 @@ Implement _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jo
 * **write**, string to be writer on log file
 
 **Exceptions:**
-* **LockLogException**, exception raised if _Jogger-Lock_ failed
+* **LockLogException**, exception thrown if _Jogger-Lock_ failed
 
 > Example:
 > ```java
@@ -531,7 +531,7 @@ This method get the path of log file to work on.
 Return the string with the path of log file to work on.
 
 **Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+* **LogFileException**, exception thrown if an error is return while working on the log file
 
 > Example:
 > ```java
@@ -548,7 +548,7 @@ This method get the log file to work on.
 Return the log file to work on.
 
 **Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+* **LogFileException**, exception thrown if an error is return while working on the log file
 
 > Example:
 > ```java
@@ -565,7 +565,7 @@ This method get the log file to work on, only if it exists.
 If the log file exists return it, otherwise return null.
 
 **Exceptions:**
-* **LogFileException**, exception raised if an error is return while working on the log file
+* **LogFileException**, exception thrown if an error is return while working on the log file
 
 > Example:
 > ```java
@@ -589,7 +589,7 @@ For more info [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock).
 Return true if _Jogger-Lock_ is disable or the lock is successful, false otherwise.
 
 **Exceptions:**
-* **LockLogException**, exception raised if the timeout for the lock expires
+* **LockLogException**, exception thrown if the timeout for the lock expires
 
 #### `void tryUnlock()`
 
