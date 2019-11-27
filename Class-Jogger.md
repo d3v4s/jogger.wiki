@@ -3,7 +3,11 @@
 > Package [jogger](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger)  
 > File [Jogger.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/Jogger.java)
 
-Jogger is the principal class to manage the logs.
+Jogger is the principal class to manage the logs.  
+You can extend me and create your log class. Look
+[JoggerDebug](https://github.com/d3v4s/jogger/wiki/Class-JoggerDebug) and
+[JoggerError](https://github.com/d3v4s/jogger/wiki/Class-JoggerError), they are
+two simple example.
 
 ## Constructs
 * [Jogger(String... splitLogDir)](#joggerstring-splitlogdir)

@@ -71,8 +71,8 @@ This construct set the log name and the max size of log file.
   * [void writeError()](#)
   * [void writeError(String write)](#)
 
-> Check the class parent [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
-for other methods.
+> For other methods check the class parent
+[Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
 
 ***
 
@@ -171,6 +171,7 @@ This method active or disable the print of stack trace on log.
 ### Log
 
 #### `void writeLog(String write)`
+
 > Override [`void writeLog(String write)`](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
 of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
 
