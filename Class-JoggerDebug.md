@@ -8,9 +8,9 @@ JoggerDebug is the class to manage the debug logs of an application.
 This class is an extension of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger) class.
 
 ## Constructs
-* [JoggerDebug()](#)
-* [JoggerDebug(String nameLog)](#)
-* [JoggerDebug(String nameLog, Integer maxSizeBytes)](#)
+* [JoggerDebug()](#joggerdebug-1)
+* [JoggerDebug(String nameLog)](#joggerdebugstring-logname)
+* [JoggerDebug(String nameLog, Integer maxSizeBytes)](#joggerdebugstring-logname)
 
 ***
 
@@ -53,23 +53,23 @@ This construct set the log name and the max size of log file.
 ## Methods
 
 * [**Get and Set**](#get-and-set)
-  * [public boolean isDebug()](#)
-  * [void setDebug(boolean debug)](#)
-  * [boolean isPrintStackTrace()](#)
-  * [void setPrintStackTrace(boolean printStackTrace)](#)
+  * [boolean isDebug()](#boolean-isdebug)
+  * [void setDebug(boolean debug)](#void-setdebugboolean-debug)
+  * [boolean isPrintStackTrace()](#boolean-isprintstacktrace)
+  * [void setPrintStackTrace(boolean printStackTrace)](#void-setprintstacktraceboolean-printstacktrace)
 
 * [**Log**](#log)
-  * [void writeLog(String write)](#)
-  * [void writeStart()](#)
-  * [void writeStart(String write)](#)
-  * [void writeEnd()](#)
-  * [void writeEnd(String write)](#)
-  * [void writeSuccess()](#)
-  * [void writeSuccess(String write)](#)
-  * [void writeFail()](#)
-  * [void writeFail(String write)](#)
-  * [void writeError()](#)
-  * [void writeError(String write)](#)
+  * [void writeLog(String write)](#void-writelogstring-write)
+  * [void writeStart()](#void-writestart)
+  * [void writeStart(String write)](#void-writestartstring-write)
+  * [void writeEnd()](#void-writeend)
+  * [void writeEnd(String write)](#void-writeendstring-write)
+  * [void writeSuccess()](#void-writesuccess)
+  * [void writeSuccess(String write)](#void-writesuccessstring-write)
+  * [void writeFail()](#void-writefail)
+  * [void writeFail(String write)](#void-writefailstring-write)
+  * [void writeError()](#void-writeerror)
+  * [void writeError(String write)](#void-writeerrorstring-write)
 
 > For other methods check the class parent
 [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
@@ -296,9 +296,6 @@ This method write 'FAIL' with your message, through the `writLog(String write)` 
 > JoggerDebug joggerDebug = new JoggerDebug();
 > joggerDebug.setDebug(true);
 > joggerDebug.writeError("AZZ!!!");
-> ```
-> joggerDebug.setDebug(true);
-> joggerDebug.writeLog("DEBUG ENABLED");
 > ```
 
 ***

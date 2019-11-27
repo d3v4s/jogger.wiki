@@ -8,9 +8,9 @@ JoggerError is the class to log the exception of an appllication.
 This class is an extension of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger) class.
 
 ## Constructs
-* [JoggerError()](#)
-* [JoggerError(String nameLog)](#)
-* [JoggerError(String nameLog, Integer maxSizeBytes)](#)
+* [JoggerError()](#joggererror-1)
+* [JoggerError(String nameLog)](#joggererrorstring-logname)
+* [JoggerError(String nameLog, Integer maxSizeBytes)](#joggererrorstring-logname-integer-maxsizebytes)
 
 ***
 
@@ -53,8 +53,8 @@ This construct set the log name and the max size of log file.
 ## Methods
 
 * [**Log**](#log)
-  * [void writeLog(String write)](#)
-  * [void writeLog(Exception exception)](#)
+  * [void writeLog(Exception exception)](#void-writelogexception-exception)
+  * [void writeLog(String write)](#void-writelogstring-write)
 
 > For other methods check the class parent
 [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
@@ -62,13 +62,6 @@ This construct set the log name and the max size of log file.
 ***
 
 ### Log
-
-#### `void writeLog(String write)`
-
-> Override [`void writeLog(String write)`](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
-of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
-
-This method is deprecated and not working. Use [`void writeLog(Exception exception)`](#).
 
 #### `void writeLog(Exception exception)`
 > `throws LockLogException`
@@ -89,5 +82,12 @@ Implement _Jogger-Lock_. For more info [Jogger-Lock](https://github.com/d3v4s/jo
 >	joggerError.writeLog(e);
 > }
 > ```
+
+#### `void writeLog(String write)`
+
+> Override [`void writeLog(String write)`](https://github.com/d3v4s/jogger/wiki/Class-Jogger#void-writelogstring-write)
+of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
+
+This method is deprecated and not working. Use [`void writeLog(Exception exception)`](#void-writelogexception-exception).
 
 ***
