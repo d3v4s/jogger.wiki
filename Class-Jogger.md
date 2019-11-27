@@ -335,7 +335,7 @@ If exists return the path of log file to work on, null otherwise.
 #### `String getPrefixLogFile()`
 
 This method get the prefix for log file name.
-> Default *log\_*
+> Default *"log\_"*
 
 **Return:**  
 Return the prefix for log file name.
@@ -362,7 +362,7 @@ This method set the prefix for log file name.
 #### `String getLogName()`
 
 This method get the log name.
-> Default _jogger_
+> Default _"jogger"_
 
 **Return:**  
 Return the log name.
@@ -387,7 +387,7 @@ This method set the log name.
 > ```
 
 #### `String getFileType()`
-> Default _.log_
+> Default _".log"_
 
 This method get the log file type.
 
