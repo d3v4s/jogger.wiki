@@ -2,7 +2,7 @@
 
 Jogger is a Java library to manage the logs of an application
 
-Download ~~[releases](https://github.com/d3v4s/jogger/releases)~~
+Download [releases](https://github.com/d3v4s/jogger/releases)
 
 ## [Classes](Classes)
 * [Jogger](Class-Jogger)

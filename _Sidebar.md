@@ -11,3 +11,8 @@
 
 ## Feature
 * [Jogger-Lock](Jogger-Lock)
+
+***
+
+# Downloads
+* [Releases](https://github.com/d3v4s/jogger/releases)
