@@ -5,14 +5,24 @@
 > File [JoggerError.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/jogger/JoggerError.java)
 
 JoggerError is the class to log the exception of an appllication.
-This class is an extension of [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger) class.
+This class is an extension of [Jogger](Class-Jogger) class.
 
-## Constructs
-* [JoggerError()](#joggererror-1)
-* [JoggerError(String nameLog)](#joggererrorstring-logname)
-* [JoggerError(String nameLog, Integer maxSizeBytes)](#joggererrorstring-logname-integer-maxsizebytes)
+* [**Constructs**](#constructs)
+  * [JoggerError()](#joggererror-1)
+  * [JoggerError(String nameLog)](#joggererrorstring-logname)
+  * [JoggerError(String nameLog, Integer maxSizeBytes)](#joggererrorstring-logname-integer-maxsizebytes)
+
+* [**Methods**](#methods)
+  * [**Log**](#log)
+    * [void writeLog(Exception exception)](#void-writelogexception-exception)
+    * [void writeLog(String write)](#void-writelogstring-write)
+
+> For other methods check the class parent
+[Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
 
 ***
+
+## Constructs
 
 ### `JoggerError()`
 
@@ -51,15 +61,6 @@ This construct set the log name and the max size of log file.
 ***
 
 ## Methods
-
-* [**Log**](#log)
-  * [void writeLog(Exception exception)](#void-writelogexception-exception)
-  * [void writeLog(String write)](#void-writelogstring-write)
-
-> For other methods check the class parent
-[Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger).
-
-***
 
 ### Log
 

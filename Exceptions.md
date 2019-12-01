@@ -8,7 +8,6 @@
 > Package [exception](https://github.com/d3v4s/jogger/tree/master/jogger/src/exception)  
 > File [LockLogException.java](https://github.com/d3v4s/jogger/tree/master/jogger/src/exception/LockLogException.java)
 
-
 This exception is thrown if _Jogger-Lock_ failed.
 
 ***

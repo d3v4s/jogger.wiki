@@ -1,13 +1,13 @@
-# [Home](https://github.com/d3v4s/jogger/wiki)
+# [Home](Home)
 
-## [Classes](https://github.com/d3v4s/jogger/wiki/Classes)
-* [Jogger](https://github.com/d3v4s/jogger/wiki/Class-Jogger)
-* [JoggerDebug](https://github.com/d3v4s/jogger/wiki/Class-JoggerDebug)
-* [JoggerError](https://github.com/d3v4s/jogger/wiki/Class-JoggerError)
+## [Classes](Classes)
+* [Jogger](Class-Jogger)
+* [JoggerDebug](Class-JoggerDebug)
+* [JoggerError](Class-JoggerError)
 
-## [Exceptions](https://github.com/d3v4s/jogger/wiki/Exceptions)
-* [LogFileException](https://github.com/d3v4s/jogger/wiki/Exceptions#logfileexception)
-* [LockLogException](https://github.com/d3v4s/jogger/wiki/Exceptions#locklogexception)
+## [Exceptions](Exceptions)
+* [LogFileException](Exceptions#logfileexception)
+* [LockLogException](Exceptions#locklogexception)
 
 ## Feature
-* [Jogger-Lock](https://github.com/d3v4s/jogger/wiki/Jogger-Lock)
+* [Jogger-Lock](Jogger-Lock)
